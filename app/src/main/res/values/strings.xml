@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_label">Jarvis Asistan Erişilebilirlik Servisi</string>
+    <string name="accessibility_service_description">Jarvis asistanının ekranı analiz etmesine ve kontrol etmesine olanak sağlar.</string>
+    <string name="notification_listener_label">Jarvis Bildirim Dinleyici</string>
+    <string name="channel_jarvis_main">Jarvis Ana Kanal</string>
+    <string name="channel_wake_word">Uyandırma Kelimesi</string>
+    <string name="channel_tasks">Görev Bildirimleri</string>
+    <string name="notification_jarvis_running">Jarvis çalışıyor</string>
+    <string name="notification_wake_word_listening">Uyandırma kelimesi dinleniyor…</string>
+</resources>
